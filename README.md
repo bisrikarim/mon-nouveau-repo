@@ -1,2 +1,1 @@
-# mon-nouveau-repo
-Mon premier repo via Git Visual
+# Mon nouveau repo\nCréé via Git Visual 🚀
